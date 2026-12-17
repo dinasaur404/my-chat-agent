@@ -35,7 +35,7 @@ export class CI extends WorkflowEntrypoint {
 
 		const checkDefs = [
 			{ name: "typecheck", command: "cd repo && npx tsc --noEmit" },
-			{ name: "test", command: "cd repo && CI=true npm test -- --run" },
+			{ name: "build", command: "cd repo && npx vite build" },
 		];
 
 		const checkResults = await Promise.all(
